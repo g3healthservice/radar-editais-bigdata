@@ -1,8 +1,8 @@
 {
-"build": 1797440921,
-"geradoEm": "2026-12-16",
+"build": 1797466899,
+"geradoEm": "2026-12-17",
 "modo": "incremental",
-"totalCaptado": 1806,
+"totalCaptado": 1866,
 "itens": [
 {
 "numeroControlePNCP": "95719373000123-1-000128/2026",
@@ -907,36 +907,6 @@
 "processo": "00000000000000000008"
 },
 {
-"numeroControlePNCP": "46374500000194-1-010375/2026",
-"orgao": "SECRETARIA DE ESTADO DA SAUDE",
-"cnpj": "46374500000194",
-"esfera": "Estadual",
-"poder": "Executivo",
-"unidade": "ESP-INSTITUTO DE SAUDE",
-"municipio": "São Paulo",
-"uf": "SP",
-"codigoIbge": "3550308",
-"objeto": "Aquisição de Licença de Uso de Software - Adobe",
-"modalidade": "Dispensa",
-"srp": false,
-"valorEstimado": 9182.99,
-"dataEncerramentoProposta": "2026-12-18T08:00:00",
-"dataPublicacaoPncp": "2026-12-14T14:31:34",
-"fonteRecurso": [
-"Não identificado no texto (conferir edital)"
-],
-"eixos": [
-"Licenciamento de software / SaaS"
-],
-"cnaes": [
-"62.02/62.03/63.11"
-],
-"categoria": "disputar",
-"prioritario": false,
-"linkEdital": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09018006000162026",
-"processo": "024.00156973/2026-62"
-},
-{
 "numeroControlePNCP": "12208466000166-1-000026/2026",
 "orgao": "CONSORCIO PUBLICO DE SAUDE DA MICRORREGIAO DE SOBRAL - CPSMS",
 "cnpj": "12208466000166",
@@ -1751,6 +1721,36 @@
 "processo": "382 / 2026 - 2126"
 },
 {
+"numeroControlePNCP": "08088254000115-1-000156/2026",
+"orgao": "MUNICIPIO DE CARNAUBA DOS DANTAS",
+"cnpj": "08088254000115",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "MUNICIPIO DE CARNAUBA DOS DANTAS",
+"municipio": "Carnaúba dos Dantas",
+"uf": "RN",
+"codigoIbge": "2402402",
+"objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM SERVIÇOS DE HOSPEDAGEM MENSAL E SUPORTE DO WEBSITE, MANUTENÇÃO DO GERENCIADOR DO CONTEUDO E SUPORTE TECNICO, MANUTENÇÃO DOS SISTEMAS E-SIC, LICITAÇÕES E OUVIDORIA",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 7591.56,
+"dataEncerramentoProposta": "2026-12-21T08:30:00",
+"dataPublicacaoPncp": "2026-12-16T13:46:19",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Consultoria / apoio administrativo"
+],
+"cnaes": [
+"70.20-4/00 · 82.11-3/00"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://transparencia.agilirn.com.br/prefcarnaubadantas-rn/licitacoes/licitacao?id=1618",
+"processo": "8895"
+},
+{
 "numeroControlePNCP": "23982047000101-1-000022/2026",
 "orgao": "SUPERINTENDENCIA MUNICPAL DE TRNSITO - SUMTRAN",
 "cnpj": "23982047000101",
@@ -2083,6 +2083,36 @@
 "processo": "108"
 },
 {
+"numeroControlePNCP": "13651831000175-1-000009/2026",
+"orgao": "IRAMAIA CAMARA MUNICIPAL",
+"cnpj": "13651831000175",
+"esfera": "Municipal",
+"poder": "Legislativo",
+"unidade": "CÂMARA MUNICIPAL DE IRAMAIA",
+"municipio": "Iramaia",
+"uf": "BA",
+"codigoIbge": "2914307",
+"objeto": "contratação de empresa para a prestação de serviço informatizado, utilizando software próprio para captação dos bens e apuração dinâmica do inventário, levantamento cadastral in loco e atualizações de dados físicos e contábeis do patrimônio público de bens móveis e imóveis, em conformidade com a Norma Brasileira de Contabilidade Aplicada ao Setor Público – NBCASP, com disponibilização dos dados em Plataforma Web com utilização de Tecnologia QR-CODE em todas as localizações pertencentes à Câmara Municipal de Iramaia/BA",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 14333.33,
+"dataEncerramentoProposta": "2026-12-21T14:00:00",
+"dataPublicacaoPncp": "2026-12-16T18:21:33",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": null,
+"processo": "030"
+},
+{
 "numeroControlePNCP": "13866843000117-1-000013/2026",
 "orgao": "MUNICIPIO DE ITATIM",
 "cnpj": "13866843000117",
@@ -2113,6 +2143,36 @@
 "processo": "143/2026"
 },
 {
+"numeroControlePNCP": "13910690000168-1-000152/2026",
+"orgao": "MUNICIPIO DE UBAIRA",
+"cnpj": "13910690000168",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "PREFEITURA MUNICIPAL DE UBAÍRA",
+"municipio": "Ubaíra",
+"uf": "BA",
+"codigoIbge": "2932101",
+"objeto": ". Contratação de empresa especializada para a prestação de serviços de treinamento e capacitação profissional em Segurança e Saúde no Trabalho de aproximadamente 78 (setenta e oito) servidores vinculados à Secretaria Municipal de Obras Serviços Públicos e Infraestrutura da Prefeitura Municipal de Ubaíra – BA, incluindo o fornecimento de Equipamentos de Proteção Individual (EPIs), adequados às atividades desempenhadas pelos trabalhadores, bem como a elaboração, atualização e emissão dos documentos técnicos de Saúde e Segurança do Trabalho, compreendendo: Programa de Gerenciamento de Riscos (PGR), Programa de Controle Médico de Saúde Ocupacional (PCMSO) e Laudo Técnico das Condições Ambientais do Trabalho (LTCAT), conforme as disposições legais e regulamentares aplicáveis",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 65073.08,
+"dataEncerramentoProposta": "2026-12-21T23:59:00",
+"dataPublicacaoPncp": "2026-12-16T16:23:37",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Psicologia / riscos psicossociais"
+],
+"cnaes": [
+"86.50-0/03"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "sai.io.org.br/site/PublicadoPncp/176149?localConsulta=2&title=2&cod=1905",
+"processo": "SMO 054/2026"
+},
+{
 "numeroControlePNCP": "37420650000104-1-000019/2026",
 "orgao": "MUNICIPIO DE LAJEADO",
 "cnpj": "37420650000104",
@@ -2141,6 +2201,36 @@
 "prioritario": false,
 "linkEdital": "https://bnccompras.com/Process/ProcessView?param1=[gkz]XNdyX9W/mJn8SUqce6zyi8Gt8jUgzNH8dDv8/J6aHUoxfAYEqGVJwN21nWpr4nuQqgZu8N6neFkj7M1vXWaEdefunVQRL0xm6AK9agYYQvY=",
 "processo": "1590/2026"
+},
+{
+"numeroControlePNCP": "46374500000194-1-010375/2026",
+"orgao": "SECRETARIA DE ESTADO DA SAUDE",
+"cnpj": "46374500000194",
+"esfera": "Estadual",
+"poder": "Executivo",
+"unidade": "ESP-INSTITUTO DE SAUDE",
+"municipio": "São Paulo",
+"uf": "SP",
+"codigoIbge": "3550308",
+"objeto": "Aquisição de Licença de Uso de Software - Adobe",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 9182.99,
+"dataEncerramentoProposta": "2026-12-22T08:00:00",
+"dataPublicacaoPncp": "2026-12-14T14:31:34",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=09018006000162026",
+"processo": "024.00156973/2026-62"
 },
 {
 "numeroControlePNCP": "07605850000162-1-000306/2026",
@@ -2201,6 +2291,96 @@
 "prioritario": false,
 "linkEdital": "https://bnccompras.com/Process/ProcessView?param1=[gkz]u4pngviNNpnTh2x6ps22GP9VLQeMFl_wKJDjtUGZci1lDb_ja3MRVv0YJKLc1P680loaxi0WQvvhVOFIyTZ75jSykn52StBcYqeDLinrCbo=",
 "processo": "044/2026"
+},
+{
+"numeroControlePNCP": "00394452000103-1-026286/2026",
+"orgao": "COMANDO DO EXERCITO",
+"cnpj": "00394452000103",
+"esfera": "Federal",
+"poder": "Executivo",
+"unidade": "HOSPITAL MILITAR DE RESENDE",
+"municipio": "Resende",
+"uf": "RJ",
+"codigoIbge": "3304201",
+"objeto": "Contratação de empresa especializada para prestação de serviço de implantação, licenciamento de software de gerenciamento e interfaceamento de equipamentos de análises clínicas laboratoriais.",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 40793.16,
+"dataEncerramentoProposta": "2026-12-22T08:00:00",
+"dataPublicacaoPncp": "2026-12-16T08:23:08",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=16023906001152026",
+"processo": "65362.013602/2026-19"
+},
+{
+"numeroControlePNCP": "03353358000196-1-000052/2026",
+"orgao": "MINISTERIO DO DESENVOLVIMENTO REGIONAL",
+"cnpj": "03353358000196",
+"esfera": "Federal",
+"poder": "Executivo",
+"unidade": "DIRETORIA DE ADMINISTRAÇÃO",
+"municipio": "Brasília",
+"uf": "DF",
+"codigoIbge": "5300108",
+"objeto": "Contratação de solução especializada para orçamentação de obras públicas, disponibilizada em modelo Software como Serviço (SaaS), acessível por meio de ambiente web, com capacidade para atendimento de até 15 de (quinze) usuários simultâneos, contemplando utilização de bases referenciais oficiais de custos, geração relatórios técnicos, cronogramas físico-financeiros, análise de curva ABC, comparação entre orçamentos e cenários, suporte técnico e conforme condições, quantidades e exigênciasatualização contínua da solução durante toda a vigência contratual, estabelecidas neste Aviso de Contratação Direta e seus anexos.",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 19782.0,
+"dataEncerramentoProposta": "2026-12-22T08:00:00",
+"dataPublicacaoPncp": "2026-12-16T16:29:49",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=53000106001312026",
+"processo": "59000.004622/2025-16"
+},
+{
+"numeroControlePNCP": "16888315000157-1-000063/2026",
+"orgao": "UNIVERSIDADE FEDERAL DOS VALES DO JEQUITINHONHA E MUCURI",
+"cnpj": "16888315000157",
+"esfera": "Federal",
+"poder": "Executivo",
+"unidade": "UNIV.FED.DOS VALES DO JEQUITINHONHA E MUCURI",
+"municipio": "Diamantina",
+"uf": "MG",
+"codigoIbge": "3121605",
+"objeto": "Contratação de cessão temporária de licença de uso de software especializado para pesquisa de preços, orçamentação e acompanhamento de obras e serviços de engenharia, com integração à ferramenta BIM, medição de obras, diário de obras e planejamento de obras, para 05 (cinco) usuários com acesso simultâneo, pelo período de 24 (vinte e quatro) meses, destinada à Diretoria de Obras e Serviços de Engenharia (DSENG) da Universidade Federal dos Vales do Jequitinhonha e Mucuri – UFVJM",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 13388.0,
+"dataEncerramentoProposta": "2026-12-22T08:00:00",
+"dataPublicacaoPncp": "2026-12-16T16:58:25",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15303606001792026",
+"processo": "23086.011978/2026-47"
 },
 {
 "numeroControlePNCP": "16978926000196-1-000042/2026",
@@ -2501,6 +2681,36 @@
 "prioritario": true,
 "linkEdital": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=17021705000322026",
 "processo": "10280-727.859/2026-61"
+},
+{
+"numeroControlePNCP": "18194076000160-1-000112/2026",
+"orgao": "MUNICIPIO DE BOCAINA DE MINAS",
+"cnpj": "18194076000160",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "Prefeitura Municipal de Bocaina de Minas",
+"municipio": "Bocaina de Minas",
+"uf": "MG",
+"codigoIbge": "3107208",
+"objeto": "[Portal de Compras Públicas] - Contratação de empresa especializada para a prestação de serviços de implantação, utilizando a base de dados já existente, hospedagem em ambiente de computação em nuvem (cloud computing), manutenção contínua, realização de backups semanais e\natualização periódica do PEC (Prontuário Eletrônico do Cidadão), integrante da Estratégia e-SUS Atenção Primária à Saúde (e-SUS APS), do Ministério da Saúde, visando assegurar a continuidade, a disponibilidade, a segurança, a integridade e o adequado funcionamento do sistema utilizado pelos serviços de saúde do Município de Bocaina de Minas/MG, conforme condições, quantidades e exigências estabelecidas neste Aviso de Contratação Direta e seus anexos.",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 11850.0,
+"dataEncerramentoProposta": "2026-12-22T13:00:00",
+"dataPublicacaoPncp": "2026-12-16T14:18:46",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Apoio à gestão de saúde"
+],
+"cnaes": [
+"86.60-7/00"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://www.portaldecompraspublicas.com.br/processos/MG/Prefeitura-Municipal-de-Bocaina-de-Minas-1567/DE-37-2026-2026-532608",
+"processo": "111/2026"
 },
 {
 "numeroControlePNCP": "27277041000186-1-000003/2026",
@@ -3797,6 +4007,36 @@
 "processo": "0027/2026"
 },
 {
+"numeroControlePNCP": "18449132000160-1-000174/2026",
+"orgao": "MUNICIPIO DE FRUTAL",
+"cnpj": "18449132000160",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "MUNICIPIO DE FRUTAL/MG ",
+"municipio": "Frutal",
+"uf": "MG",
+"codigoIbge": "3127107",
+"objeto": "[LICITANET] - Aquisição de 80 (oitenta) licenças de uso de solução corporativa de segurança da informação, baseada na tecnologia de Detecção e Resposta em Endpoints - EDR (Endpoint Detection and Response).\n\n",
+"modalidade": "Pregão - Eletrônico",
+"srp": false,
+"valorEstimado": 41729.6,
+"dataEncerramentoProposta": "2026-12-30T08:30:00",
+"dataPublicacaoPncp": "2026-12-15T15:55:19",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://licitanet.com.br/sessao/211300",
+"processo": "381"
+},
+{
 "numeroControlePNCP": "06002372000133-1-000120/2026",
 "orgao": "MUNICIPIO DE ANAJATUBA",
 "cnpj": "06002372000133",
@@ -4129,6 +4369,66 @@
 "processo": "E00232"
 },
 {
+"numeroControlePNCP": "41336843000140-1-000009/2026",
+"orgao": "MUNICIPIO DE SOLONOPOLE - CAMARA MUNICIPAL",
+"cnpj": "41336843000140",
+"esfera": "Municipal",
+"poder": "Legislativo",
+"unidade": "CÂMARA MUNICIPAL DE SOLONÓPOLE",
+"municipio": "Solonópole",
+"uf": "CE",
+"codigoIbge": "2313005",
+"objeto": "Contratação de empresa especializada para o licenciamento de uso de 02 (duas) soluções de software como serviço (SaaS), pelo período de 12 (doze) meses, destinadas ao atendimento das necessidades da Câmara Municipal de Solonópole/CE, compreendendo a Plataforma Balcão do Cidadão e o Sistema de Gestão das Comissões Legislativas, incluindo hospedagem, configuração e implantação inicial, capacitação de usuários, suporte técnico, garantia de funcionamento, manutenção, atualizações e serviços de transição ao término da contratação, conforme especificações e condições estabelecidas no Termo de Referência",
+"modalidade": "Pregão - Eletrônico",
+"srp": false,
+"valorEstimado": 103131.6,
+"dataEncerramentoProposta": "2026-12-31T07:59:00",
+"dataPublicacaoPncp": "2026-12-16T17:25:30",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "http://precodereferencia.m2atecnologia.com.br/c/E29HG_nyQkqMrG3Sth3e0w.NubyG8YLAR7Z/",
+"processo": "0000120261126000140"
+},
+{
+"numeroControlePNCP": "19493732000199-1-000140/2026",
+"orgao": "CONSORCIO INTERFEDERATIVO MINAS GERAIS - CIMINAS",
+"cnpj": "19493732000199",
+"esfera": "Não informado",
+"poder": "Executivo",
+"unidade": "CONSORCIO INTERFEDERATIVO MINAS GERAIS - CIMINAS",
+"municipio": "Araxá",
+"uf": "MG",
+"codigoIbge": "3104007",
+"objeto": "[LICITANET] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO FORNECIMENTO DE SOLUÇÃO INTEGRADA EM MODALIDADE SAAS PARA GESTÃO E PROCESSAMENTO DE INFRAÇÕES DE TRÂNSITO E TRANSPORTE EM ATENDIMENTO AOS ORGAOS DEMANDANTES",
+"modalidade": "Pregão - Eletrônico",
+"srp": true,
+"valorEstimado": 101667524.7,
+"dataEncerramentoProposta": "2026-12-31T13:30:00",
+"dataPublicacaoPncp": "2026-12-16T16:19:37",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://licitanet.com.br/sessao/211577",
+"processo": "136"
+},
+{
 "numeroControlePNCP": "27080605001753-1-000098/2026",
 "orgao": "SECRETARIA DE ESTADO DA SAUDE",
 "cnpj": "27080605001753",
@@ -4399,6 +4699,36 @@
 "processo": "4271/2026"
 },
 {
+"numeroControlePNCP": "26989715000102-1-000013/2027",
+"orgao": "MINISTERIO PUBLICO DA UNIAO",
+"cnpj": "26989715000102",
+"esfera": "Federal",
+"poder": "Executivo",
+"unidade": "PROCURADORIA REGIONAL DO TRABALHO 17A REG./ES",
+"municipio": "Vitória",
+"uf": "ES",
+"codigoIbge": "3205309",
+"objeto": "Contratação de empresa especializada para a prestação de serviços de gestão integrada de frota, incluindo a implantação, intermediação e administração de um sistema informatizado integrado, acessível via web, com operação on-line em tempo real, abrangendo o fornecimento de combustíveis, manutenção preventiva e corretiva, incluindo o fornecimento de peças, serviços de lavagem automotiva e transporte por guincho para a frota de veículos da Procuradoria Regional do Trabalho da 17ª Região.",
+"modalidade": "Pregão - Eletrônico",
+"srp": false,
+"valorEstimado": 254000.0,
+"dataEncerramentoProposta": "2027-01-04T09:00:00",
+"dataPublicacaoPncp": "2026-12-16T15:47:55",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=38000705000012027",
+"processo": "20.02.1700.0000933/2026-46"
+},
+{
 "numeroControlePNCP": "44555027000116-1-000128/2026",
 "orgao": "MUNICIPIO DE PIRAJUI",
 "cnpj": "44555027000116",
@@ -4489,6 +4819,36 @@
 "processo": "45"
 },
 {
+"numeroControlePNCP": "28645786000113-1-000001/2027",
+"orgao": "MUNICIPIO DE SAO SEBASTIAO DO ALTO",
+"cnpj": "28645786000113",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "PREFEITURA MUNICIPAL SAO SEBASTIAO DO ALTO-RJ",
+"municipio": "São Sebastião do Alto",
+"uf": "RJ",
+"codigoIbge": "3305307",
+"objeto": "CONTRATAÇÃO DE SERVIÇOS TÉCNICOS DE CONSULTORIA E AVALIAÇÃO ATUARIAL DO REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL (RPPS) EXERCÍCIO 2027, ANO-BASE 2026",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 10569.62,
+"dataEncerramentoProposta": "2027-01-05T08:00:00",
+"dataPublicacaoPncp": "2026-12-16T12:16:06",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Auditoria / consultoria atuarial"
+],
+"cnaes": [
+"66.21-5/02"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98590506000012027",
+"processo": "197/2026"
+},
+{
 "numeroControlePNCP": "82575812000120-1-000571/2026",
 "orgao": "MUNICIPIO DE PORTO BELO",
 "cnpj": "82575812000120",
@@ -4517,6 +4877,36 @@
 "prioritario": false,
 "linkEdital": "https://www.portaldecompraspublicas.com.br/processos/SC/Prefeitura-Municipal-de-Porto-Belo-1303/RPE-368-2026-2026-530098",
 "processo": "382 / 2026 - 2126"
+},
+{
+"numeroControlePNCP": "92451152000129-1-000250/2026",
+"orgao": "MUNICIPIO DE PONTAO",
+"cnpj": "92451152000129",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "Município de Pontão",
+"municipio": "Pontão",
+"uf": "RS",
+"codigoIbge": "4314779",
+"objeto": "[Portal de Compras Públicas] - Contratação de empresa especializada para a prestação de serviços de Segurança e Saúde no Trabalho (SST), compreendendo a gestão e o envio dos eventos de SST ao eSocial, a elaboração e atualização do Programa de Gerenciamento de Riscos (PGR), do Programa de Controle Médico de Saúde Ocupacional (PCMSO) e do Laudo Técnico das Condições Ambientais do Trabalho (LTCAT), a emissão de Perfil Profissiográfico Previdenciário (PPP) e de Comunicação de Acidente de Trabalho (CAT), a elaboração de laudos médicos e de laudos de insalubridade, a avaliação por junta médica e a realização de exames ocupacionais clínicos e complementares, destinados aos servidores do Município de Pontão/RS.",
+"modalidade": "Pregão - Eletrônico",
+"srp": false,
+"valorEstimado": 37201.94,
+"dataEncerramentoProposta": "2027-01-05T08:59:00",
+"dataPublicacaoPncp": "2026-12-16T16:04:00",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Psicologia / riscos psicossociais"
+],
+"cnaes": [
+"86.50-0/03"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Pontao-1258/PE-32-2026-2026-532639",
+"processo": "1354"
 },
 {
 "numeroControlePNCP": "17231564000138-1-000001/2027",
@@ -4579,6 +4969,36 @@
 "processo": "077-2026"
 },
 {
+"numeroControlePNCP": "45152782000112-1-000027/2026",
+"orgao": "MUNICIPIO DE ALTAIR",
+"cnpj": "45152782000112",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "MUNICIPIO DE ALTAIR",
+"municipio": "Altair",
+"uf": "SP",
+"codigoIbge": "3500907",
+"objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS MÉDICOS GENERALISTAS (PLANTONISTA), INCLUSIVE O ACOMPANHAMENTO MÉDICO DE PACIENTES NAS TRANSFERÊNCIAS INTERMUNICIPAIS, BEM COMO A PRESTAÇÃO DE SERVIÇOS DE TELEMEDICINA",
+"modalidade": "Pregão - Eletrônico",
+"srp": false,
+"valorEstimado": 2627110.44,
+"dataEncerramentoProposta": "2027-01-05T09:00:00",
+"dataPublicacaoPncp": "2026-12-16T15:48:30",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Assistencial / telessaúde"
+],
+"cnaes": [
+"86.30-5/03 · 86.50"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://licitamaisbrasil.com.br/detalhes-do-edital/hs1zhSQno-nX03dc",
+"processo": "000038/26"
+},
+{
 "numeroControlePNCP": "18349894000195-1-000082/2026",
 "orgao": "MUNICIPIO DE ALMENARA",
 "cnpj": "18349894000195",
@@ -4639,6 +5059,36 @@
 "processo": "319/2026"
 },
 {
+"numeroControlePNCP": "92963560000160-1-001655/2026",
+"orgao": "MUNICIPIO DE PORTO ALEGRE",
+"cnpj": "92963560000160",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "DLC - Diretoria de Licitações e Contratos",
+"municipio": "Porto Alegre",
+"uf": "RS",
+"codigoIbge": "4314902",
+"objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE SOLUÇÃO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO (TIC) PARA A GESTÃO HABITACIONAL DO DEMHAB, NA MODALIDADE SOFTWARE COMO SERVIÇO (SAAS), COMPREENDENDO LICENÇA DE USO (SUBSCRIÇÃO), HOSPEDAGEM EM NUVEM, IMPLANTAÇÃO E PARAMETRIZAÇÃO, MIGRAÇÃO ASSISTIDA DOS DADOS DO SISTEMA ATUALMENTE UTILIZADO, SUPORTE TÉCNICO CONTÍNUO, MANUTENÇÕES CORRETIVAS, ADAPTATIVAS E EVOLUTIVAS, TREINAMENTO DE USUÁRIOS E APOIO À TRANSIÇÃO CONTRATUAL.",
+"modalidade": "Pregão - Eletrônico",
+"srp": false,
+"valorEstimado": 1547048.44,
+"dataEncerramentoProposta": "2027-01-05T09:59:00",
+"dataPublicacaoPncp": "2026-12-16T09:45:04",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Porto-Alegre-206/PE-386-2026-2026-520916",
+"processo": "26.14.000000350-3"
+},
+{
 "numeroControlePNCP": "10120962000138-1-000017/2026",
 "orgao": "MUNICIPIO DE BARRA DE GUABIRABA",
 "cnpj": "10120962000138",
@@ -4667,6 +5117,36 @@
 "prioritario": false,
 "linkEdital": "https://app2.licitardigital.com.br/pesquisa/121554",
 "processo": "088/2026"
+},
+{
+"numeroControlePNCP": "04892707001000-1-000028/2026",
+"orgao": "DNIT-DEPARTAMENTO NACIONAL DE INFRAEST DE TRANSPORTES",
+"cnpj": "04892707001000",
+"esfera": "Federal",
+"poder": "Executivo",
+"unidade": "SUPERINTENDÊNCIA REGIONAL DO DNIT - ES",
+"municipio": "Vitória",
+"uf": "ES",
+"codigoIbge": "3205309",
+"objeto": "Registro de preços para aquisição futura de brindes personalizados diversos, visando atender às ações de Qualidade de Vida no Trabalho realizadas pelo Serviço de Gestão de Pessoas da SRE/ES (órgão gerenciador) e da SESP/RJ (órgão participante), conforme condições e exigências estabelecidas no Termo de Referência.",
+"modalidade": "Pregão - Eletrônico",
+"srp": true,
+"valorEstimado": 120069.2,
+"dataEncerramentoProposta": "2027-01-05T13:00:00",
+"dataPublicacaoPncp": "2026-12-16T04:00:08",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Psicologia / riscos psicossociais"
+],
+"cnaes": [
+"86.50-0/03"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=39301805000512026",
+"processo": "50617.000849/2026-51"
 },
 {
 "numeroControlePNCP": "83158105000109-1-000070/2026",
@@ -4817,6 +5297,36 @@
 "prioritario": false,
 "linkEdital": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=15404205003312026",
 "processo": "23116.010712/2026-82"
+},
+{
+"numeroControlePNCP": "39223581000166-1-000153/2026",
+"orgao": "MUNICIPIO DE RIO DAS OSTRAS",
+"cnpj": "39223581000166",
+"esfera": "Municipal",
+"poder": "Executivo",
+"unidade": "MRJ-PREFEITURA MUNICIPAL DE RIO DAS OSTRAS",
+"municipio": "Rio das Ostras",
+"uf": "RJ",
+"codigoIbge": "3304524",
+"objeto": "A presente demanda tem por objetivo a contratação de empresa especializada para o licenciamento de solução de Inteligência Artificial (IA), visando disponibilizar\nferramentas tecnológicas capazes de ampliar a eficiência operacional, apoiar a tomada de decisão, automatizar atividades repetitivas e elevar a qualidade dos serviços\nprestados pela Administração Pública Municipal.",
+"modalidade": "Pregão - Eletrônico",
+"srp": false,
+"valorEstimado": 104691.12,
+"dataEncerramentoProposta": "2027-01-06T09:00:00",
+"dataPublicacaoPncp": "2026-12-16T16:12:03",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=98292105006442026",
+"processo": "29363/2026"
 },
 {
 "numeroControlePNCP": "48197859000169-1-000006/2026",
@@ -5091,6 +5601,36 @@
 "processo": "21203/2026"
 },
 {
+"numeroControlePNCP": "46439683000189-1-000153/2026",
+"orgao": "MUNICIPIO DE AGUAS DE LINDOIA",
+"cnpj": "46439683000189",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "Prefeitura Municipal de Águas de Lindoia",
+"municipio": "Águas de Lindóia",
+"uf": "SP",
+"codigoIbge": "3500501",
+"objeto": "Contratação de empresa especializada para o fornecimento de licença de uso de solução integrada de software para gestão pública municipal, disponibilizada em ambiente web, compreendendo os serviços de implantação, parametrização, conversão e migração de dados, treinamento de usuários, suporte técnico, manutenção e atualizações legais, corretivas e evolutivas, bem como a disponibilização, quando solicitada pela Administração, de serviço de hospedagem externa da solução, destinada ao atendimento d",
+"modalidade": "Pregão - Eletrônico",
+"srp": false,
+"valorEstimado": null,
+"dataEncerramentoProposta": "2027-01-08T09:00:00",
+"dataPublicacaoPncp": "2026-12-16T08:36:20",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://bnccompras.com/Process/ProcessView?param1=[gkz]b8PHE7UrlrhLWOoaIFbIjL7N3N9WW2jI9vEHeQsg1xYKqSZy05esHWK5bagq33KMBxHXn88F7PIeEMsBPehzl_jCt7SxBxf7z3A5afwSSIQ=",
+"processo": "125/2026"
+},
+{
 "numeroControlePNCP": "46523155000103-1-000345/2026",
 "orgao": "MUNICIPIO DE JUQUITIBA",
 "cnpj": "46523155000103",
@@ -5119,6 +5659,36 @@
 "prioritario": false,
 "linkEdital": "https://bllcompras.com/Process/ProcessView?param1=[gkz]B28lJ3Shg2H1QUkyea704waVg8oOBVbxZcR4MUFu_yJ9bqAFr/hZ3UT/b4Pd/WS0VpTQvB5YrnD6_PV9i1901SmHBODi4aLiVXT5L55TfCs=",
 "processo": "6336(2)/2026 "
+},
+{
+"numeroControlePNCP": "04696490000163-1-000193/2026",
+"orgao": "SUP. EST. DE LICITACAO",
+"cnpj": "04696490000163",
+"esfera": "Estadual",
+"poder": "Executivo",
+"unidade": "SUPERINTEND.ESTAD.DE COMPRAS E LICITAÇÕES-RO",
+"municipio": "Porto Velho",
+"uf": "RO",
+"codigoIbge": "1100205",
+"objeto": "Constitui objeto da presente solicitação, à autorização quanto a instauração de Processo Administrativo a fim de realizar uma contratação de empresa especializada para preencher o quadro com uma equipe técnica multidisciplinar é imprescindível para suprir às necessidades do Convênio Nº 983380/2025 - Implantação da Central de Regulação de Vagas (CRV) no âmbito do sistema penitenciário do Estado de Rondônia, visando estruturar um núcleo técnico-institucional responsável pela gestão e monitoramento da capacidade prisional, conforme diretrizes da Política Nacional de Regulação de Vagas, instituída pela SENAPPEN em cooperação com o Conselho Nacional de Justiça (CNJ), no contexto do Plano Pena Justa, pelo período de 12 (doze) meses, prorrogáveis por igual período.",
+"modalidade": "Pregão - Eletrônico",
+"srp": false,
+"valorEstimado": 336492.6,
+"dataEncerramentoProposta": "2027-01-08T10:00:00",
+"dataPublicacaoPncp": "2026-12-14T12:29:36",
+"fonteRecurso": [
+"Convênio"
+],
+"eixos": [
+"Apoio à gestão de saúde"
+],
+"cnaes": [
+"86.60-7/00"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92537305002162026",
+"processo": "0033.001313/2026-45"
 },
 {
 "numeroControlePNCP": "76247378000156-1-000235/2026",
@@ -5181,6 +5751,36 @@
 "processo": "2026/000375"
 },
 {
+"numeroControlePNCP": "87344016000108-1-000798/2026",
+"orgao": "MUNICIPIO DE PORTAO",
+"cnpj": "87344016000108",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "Departamento de Compras",
+"municipio": "Portão",
+"uf": "RS",
+"codigoIbge": "4314803",
+"objeto": "[Portal de Compras Públicas] - SERVIÇOS DE SAÚDE OCUPACIONAL, SEGURANÇA E MEDICINA DO TRABALHO",
+"modalidade": "Pregão - Eletrônico",
+"srp": false,
+"valorEstimado": 255160.0,
+"dataEncerramentoProposta": "2027-01-11T08:59:00",
+"dataPublicacaoPncp": "2026-12-16T07:55:09",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Psicologia / riscos psicossociais"
+],
+"cnaes": [
+"86.50-0/03"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://www.portaldecompraspublicas.com.br/processos/RS/Prefeitura-Municipal-de-Portao-204/PE-85-2026-2026-532450",
+"processo": "9589"
+},
+{
 "numeroControlePNCP": "75371401000157-1-000096/2026",
 "orgao": "MUNICIPIO DE RONCADOR",
 "cnpj": "75371401000157",
@@ -5209,6 +5809,36 @@
 "prioritario": false,
 "linkEdital": null,
 "processo": "126/2026"
+},
+{
+"numeroControlePNCP": "11674777000158-1-000045/2026",
+"orgao": "CONSELHO REGIONAL DE ENFERMAGEM DE PERNAMBUCO COREN PE",
+"cnpj": "11674777000158",
+"esfera": "Federal",
+"poder": "Executivo",
+"unidade": "CONSELHO REGIONAL DE ENFERMAGEM DE PERNAMBUCO",
+"municipio": "Recife",
+"uf": "PE",
+"codigoIbge": "2611606",
+"objeto": "Contratação de empresa especializada para disponibilização, implantação e suporte de plataforma de Programa de Fidelidade, em modelo white label, contemplando aplicativo nativo Android e iOS, plataforma WEB, integração com sistemas do Coren-PE, gestão de usuários, campanhas, descontos, cashback, gift cards, cadastro de parceiros, área administrativa e dashboards, com capacidade de atendimento de até 300.000 usuários, pelo prazo de 18 (dezoito) meses, conforme regras definidas no Edital e seus anexos que juntos constituem o instrumento convocatório para este certame.",
+"modalidade": "Pregão - Eletrônico",
+"srp": false,
+"valorEstimado": 3200.0,
+"dataEncerramentoProposta": "2027-01-11T09:15:00",
+"dataPublicacaoPncp": "2026-12-16T15:17:07",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=38933405000332026",
+"processo": "00242.003100/2026-92"
 },
 {
 "numeroControlePNCP": "02510700000151-1-000032/2026",
@@ -5301,6 +5931,36 @@
 "processo": "0000920260714000186"
 },
 {
+"numeroControlePNCP": "26461699000180-1-000008/2027",
+"orgao": "COMPANHIA NACIONAL DE ABASTECIMENTO",
+"cnpj": "26461699000180",
+"esfera": "Federal",
+"poder": "Executivo",
+"unidade": "CONAB/SUPER. REGIONAL NO MARANHAO",
+"municipio": "São Luís",
+"uf": "MA",
+"codigoIbge": "2111300",
+"objeto": "Serviços de gerenciamento, por meio de sistema informatizado e integrado, com utilização de cartão eletrônico ou tecnologia equivalente, destinados ao atendimento da frota de veículos, máquinas e equipamentos da Conab/Sureg-MA, contemplando: o gerenciamento do fornecimento de combustíveis; o gerenciamento da manutenção preventiva e corretiva, incluindo serviços de mão de obra especializada, serviço de guincho e fornecimento de peças, acessórios, componentes e demais materiais necessários.",
+"modalidade": "Pregão - Eletrônico",
+"srp": false,
+"valorEstimado": 1074968.32,
+"dataEncerramentoProposta": "2027-01-12T08:00:00",
+"dataPublicacaoPncp": "2026-12-16T04:00:10",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=13517005000012027",
+"processo": "21444.001579/2026-26"
+},
+{
 "numeroControlePNCP": "75741348000139-1-000160/2026",
 "orgao": "MUNICIPIO DE GRANDES RIOS",
 "cnpj": "75741348000139",
@@ -5361,6 +6021,36 @@
 "processo": "9922/2026"
 },
 {
+"numeroControlePNCP": "19193527000108-1-000064/2026",
+"orgao": "CONSORCIO INTERMUNICIPAL PARA O DESENVOLVIMENTO AMBIENTAL SUSTENTAVEL DO NORTE DE MINAS CODANORTE",
+"cnpj": "19193527000108",
+"esfera": "Não informado",
+"poder": "Executivo",
+"unidade": "Central de Compras",
+"municipio": "Montes Claros",
+"uf": "MG",
+"codigoIbge": "3143302",
+"objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE PESSOA JURÍDICA PARA FORNECIMENTO DE SISTEMA DE GESTÃO HOSPITALAR INTEGRADO, PARA ATENDER ÀS DEMANDAS DOS MUNICÍPIOS CONSORCIADOS AO CODANORTE.",
+"modalidade": "Pregão - Eletrônico",
+"srp": true,
+"valorEstimado": 10609913.52,
+"dataEncerramentoProposta": "2027-01-12T08:59:00",
+"dataPublicacaoPncp": "2026-12-16T14:28:11",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Apoio à gestão de saúde"
+],
+"cnaes": [
+"86.60-7/00"
+],
+"categoria": "disputar",
+"prioritario": true,
+"linkEdital": "https://www.portaldecompraspublicas.com.br/processos/MG/Consorcio-Intermunicipal-para-o-Desenvolvimento-Ambiental-Sustentavel-do-Norte-de-Minas-CODANORTE-1158/RPE-12-2026-2026-519474",
+"processo": "38"
+},
+{
 "numeroControlePNCP": "49576416000141-1-000393/2026",
 "orgao": "MUNICIPIO DE PENAPOLIS",
 "cnpj": "49576416000141",
@@ -5419,6 +6109,36 @@
 "prioritario": false,
 "linkEdital": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=38027405000352027",
 "processo": "006.00437360/2026-41"
+},
+{
+"numeroControlePNCP": "01612906000120-1-000121/2026",
+"orgao": "MUNICIPIO DE BOA VENTURA DE SAO ROQUE",
+"cnpj": "01612906000120",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "PREFEITURA MUNICIPAL DE BOA VENTURA DE SÃO ROQUE",
+"municipio": "Boa Ventura de São Roque",
+"uf": "PR",
+"codigoIbge": "4103040",
+"objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA SERVIÇOS DE GERENCIAMENTO DA MANUTENÇÃO DA FROTA DE VEÍCULOS PERTENCENTES AO MUNICÍPIO, COM IMPLANTAÇÃO DE SISTEMA INFORMATIZADO, INCLUINDO SERVIÇOS, FORNECIMENTO DE PEÇAS E ACESSÓRIOS ATRAVÉS DA REDE CREDENCIADA, PARA ATENDER A DEMANDA DAS SECRETARIAS MUNICIPAIS DE SAÚDE, EDUCAÇÃO CULTURA E ESPORTE, OBRAS, AGRICULTURA, MEIO AMBIENTE, ADMINISTRAÇÃO, PROMOÇÃO SOCIAL, DESENVOLVIMENTO ECONÔMICO INOVAÇÃO E TURISMO...",
+"modalidade": "Pregão - Eletrônico",
+"srp": true,
+"valorEstimado": 1596500.0,
+"dataEncerramentoProposta": "2027-01-13T08:00:00",
+"dataPublicacaoPncp": "2026-12-16T15:52:47",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://bllcompras.com/Process/ProcessView?param1=[gkz]sdZmPlx7mcCOWTLBmAQ6gm88Kg3FxVXPDTJynYpuMHe6Z0Z3TvqZodOA80LHKZHDR95zmdFUjAUUF9FdCC/APv_XBF85unBEI5mKCpngEM0=",
+"processo": "1061/2026"
 },
 {
 "numeroControlePNCP": "24651234000167-1-000070/2026",
@@ -5691,6 +6411,36 @@
 "processo": "02/2026"
 },
 {
+"numeroControlePNCP": "13891510000148-1-000276/2026",
+"orgao": "MUNICIPIO DE JOAO DOURADO",
+"cnpj": "13891510000148",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "Prefeitura Municipal de João Dourado",
+"municipio": "João Dourado",
+"uf": "BA",
+"codigoIbge": "2918357",
+"objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE SOLUÇÃO INTEGRADA DE GESTÃOEDUCACIONAL EM AMBIENTE WEB, NA MODALIDADE SAAS, COM APLICATIVOS MÓVEIS, OPERAÇÃO OFFLINE, IMPLANTAÇÃO, PARAMETRIZAÇÃO, MIGRAÇÃO, CAPACITAÇÃO, HOSPEDAGEM, SUPORTE, MANUTENÇÃO E INTEGRAÇÃO COM O EDUCENSO/INEP, PARA A SECRETARIA MUNICIPAL DE EDUCAÇÃO E UNIDADES ESCOLARES DE JOÃO DOURADO – BA.",
+"modalidade": "Pregão - Eletrônico",
+"srp": false,
+"valorEstimado": null,
+"dataEncerramentoProposta": "2027-01-14T09:00:00",
+"dataPublicacaoPncp": "2026-12-16T16:46:36",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://www.portaldecompraspublicas.com.br/processos/BA/Prefeitura-Municipal-de-Joao-Dourado-2803/PE-JDPE028-2026-2026-2026-532695",
+"processo": "167/2026"
+},
+{
 "numeroControlePNCP": "45189305000121-1-000196/2026",
 "orgao": "MUNICIPIO DE CACAPAVA",
 "cnpj": "45189305000121",
@@ -5811,6 +6561,156 @@
 "processo": "1565/2026"
 },
 {
+"numeroControlePNCP": "18468033000126-1-000343/2026",
+"orgao": "MUNICIPIO DE PATROCINIO",
+"cnpj": "18468033000126",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "SECRETARIA DE COMPRAS E LICITAÇÃO",
+"municipio": "Patrocínio",
+"uf": "MG",
+"codigoIbge": "3148103",
+"objeto": "CONTRATACAO DE EMPRESA ESPECIALIZADA EM SOLUCAO INTEGRADA DE SOFTWARE PARA GESTAO PUBLICA MUNICIPAL, FORNECIDA NO MODELO DE SOFTWARE COMO SERVICO(SAAS) , HOSPEDADA EM AMBIENTE DE COMPUTACAO EM NUVEM, COM ALTA DISPONIBILIDADE, ESCALABILIDADE E SEGURANCA, GARANTINDO ACESSO SIMULTANEO E ILIMITADO DE USUARIOS, COMPATIBILIDADE COM DISPOSITIVOS MOVEIS E NAVEGADORS WEB,CONTEMPLANDO IMPLANTACAO, MIGRACAO DE DADOS,CAPACITACOES DE USUARIOS E SUPORTE TECNICO CONTINUO, ATUALIZACOES CORRETIVAS E EVOLUTIVAS, PARA ATENDER O MUNICIPIO DE PATROCINIO MG.",
+"modalidade": "Pregão - Eletrônico",
+"srp": false,
+"valorEstimado": 4588150.12,
+"dataEncerramentoProposta": "2027-01-18T09:00:00",
+"dataPublicacaoPncp": "2026-12-16T10:13:20",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://portal.licitanet.com.br/",
+"processo": "0054374"
+},
+{
+"numeroControlePNCP": "75904524000106-1-000498/2026",
+"orgao": "MUNICIPIO DE CAMPO MOURAO",
+"cnpj": "75904524000106",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "Gabinete do Secretário da Saúde",
+"municipio": "Campo Mourão",
+"uf": "PR",
+"codigoIbge": "4104303",
+"objeto": "Contratação de fornecimento e licenciamento de solução tecnológica integrada de gestão da saúde pública municipal - SESAU",
+"modalidade": "Pregão - Eletrônico",
+"srp": false,
+"valorEstimado": 564228.6,
+"dataEncerramentoProposta": "2027-01-19T08:59:00",
+"dataPublicacaoPncp": "2026-12-15T08:09:22",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": null,
+"processo": "559/2026"
+},
+{
+"numeroControlePNCP": "04485030000196-1-000006/2027",
+"orgao": "CONSELHO REGIONAL DE EDUCACAO FISICA DA 9 REGIAO - ESTADO DO PARANA",
+"cnpj": "04485030000196",
+"esfera": "Federal",
+"poder": "Executivo",
+"unidade": "CONSELHO REG. DE EDUCACAO FISICA DA 9ª REGIAO",
+"municipio": "Curitiba",
+"uf": "PR",
+"codigoIbge": "4106902",
+"objeto": "Contratação de empresa especializada na administração e no gerenciamento da frota institucional do CREF9/PR, por meio de sistema informatizado, cartão eletrônico e rede credenciada, para prestação, sob demanda, de serviços de manutenção preventiva e corretiva, diagnóstico, funilaria, pintura, lavagem e higienização, com fornecimento e aplicação de peças, pneus, baterias, óleo lubrificante e acessórios necessários à conservação e ao funcionamento dos automóveis.",
+"modalidade": "Pregão - Eletrônico",
+"srp": false,
+"valorEstimado": 90847.15,
+"dataEncerramentoProposta": "2027-01-19T10:00:00",
+"dataPublicacaoPncp": "2026-12-16T16:47:20",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=92792505000072027",
+"processo": "0152026"
+},
+{
+"numeroControlePNCP": "45291787000126-1-000025/2026",
+"orgao": "CONSORCIO INTERMUNICIPAL MULTIFINALITARIO DA REGIAO DA AMUNESC",
+"cnpj": "45291787000126",
+"esfera": "Municipal",
+"poder": "Executivo",
+"unidade": "Consórcio Intermunicipal Multifinalitário da Região da AMUNESC",
+"municipio": "Joinville",
+"uf": "SC",
+"codigoIbge": "4209102",
+"objeto": "[Portal de Compras Públicas] - Contratação de empresa(s) para prestação de serviços de Licenciamento ou Regularização do Licenciamento de Sistemas Viários.",
+"modalidade": "Concorrência - Eletrônica",
+"srp": false,
+"valorEstimado": 1296240.83,
+"dataEncerramentoProposta": "2027-01-20T09:00:00",
+"dataPublicacaoPncp": "2026-12-15T08:34:09",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://www.portaldecompraspublicas.com.br/processos/SC/Consorcio-Interfederativo-Multifinalitario-da-Regiao-da-AMUNESC-3101/CPMP-CE-008-2026-2026-523550",
+"processo": "CE 008/2026"
+},
+{
+"numeroControlePNCP": "04947432000165-1-000005/2026",
+"orgao": "INSTITUTO DE PREVIDENCIA DOS SERVIDORES PUBLICOS DO MUNICIPIO DE RESENDE",
+"cnpj": "04947432000165",
+"esfera": "Municipal",
+"poder": "Executivo",
+"unidade": "INSTITUTO DE PREVIDENCIA DOS SERVIDORES PUBLICOS DO MUNICIPIO DE RESENDE",
+"municipio": "Resende",
+"uf": "RJ",
+"codigoIbge": "3304201",
+"objeto": "RSD-020124/000695/2026- CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE SISTEMA INFORMATIZADO DE GESTÃO PREVIDENCIÁRIA, MEDIANTE DISPONIBILIZAÇÃO DE LICENÇA DE USO DE SOFTWARE, CONTEMPLANDO OS SERVIÇOS DE IMPLANTAÇÃO, CONFIGURAÇÃO, MIGRAÇÃO DE DADOS, TREINAMENTO DE USUÁRIOS, MANUTENÇÃO, ATUALIZAÇÕES, SUPORTE TÉCNICO E HOSPEDAGEM EM NUVEM, INCLUINDO O ARMAZENAMENTO E O GERENCIAMENTO DO BANCO DE DADOS, ATRAVÉS DO INSTITUTO DE PREVIDÊNCIA DOS SERVIDORES PÚBLICOS DO MUNICÍPIO DE RESENDE – ",
+"modalidade": "Pregão - Eletrônico",
+"srp": false,
+"valorEstimado": 62400.0,
+"dataEncerramentoProposta": "2027-01-20T12:00:00",
+"dataPublicacaoPncp": "2026-12-16T08:54:45",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://bnccompras.com/Process/ProcessView?param1=[gkz]3Z0joCAZXewgL_K/LW6jX1ApwRxK9Aa8rQoIVyIxtmI2PqxiF616C3DVZI_2fUtSTNeLf65_GmpS3ajFDCf_hUT0kWrIexAm1EhZpBLMS8U=",
+"processo": "RSD-020124/000695/2026"
+},
+{
 "numeroControlePNCP": "78196755000109-1-000156/2026",
 "orgao": "MUNICIPIO DE JURANDA",
 "cnpj": "78196755000109",
@@ -5929,6 +6829,66 @@
 "prioritario": false,
 "linkEdital": "www.transparencia.pr.gov.br/pte/compras/licitacoes/pesquisar-param?numprocesso=161&ano=2026&codmodalidade=66",
 "processo": "161/2026"
+},
+{
+"numeroControlePNCP": "95719472000105-1-000235/2026",
+"orgao": "MUNICIPIO DE PATO BRAGADO",
+"cnpj": "95719472000105",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "Secretaria de Administração",
+"municipio": "Pato Bragado",
+"uf": "PR",
+"codigoIbge": "4118451",
+"objeto": "Contratação de empresa especializada para disponibilização de Plataforma Eletrônica de Licitações, em modelo de Software as a Service (SaaS), acessível integralmente via Web, destinada à operacionalização e à condução dos processos licitatórios eletrônicos do Município de Pato Bragado. A solução compreenderá a disponibilização contínua do ambiente tecnológico, sua manutenção, atualização e suporte, conforme quantidades e condições mínimas relacionadas no Termo de Referência anexo ao Edital.",
+"modalidade": "Pregão - Eletrônico",
+"srp": false,
+"valorEstimado": 155.0,
+"dataEncerramentoProposta": "2027-02-01T00:00:00",
+"dataPublicacaoPncp": "2026-12-16T15:51:46",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": null,
+"processo": "224/2026"
+},
+{
+"numeroControlePNCP": "83102483000162-1-000195/2026",
+"orgao": "MUNICIPIO DE MASSARANDUBA",
+"cnpj": "83102483000162",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "Gerência de Administração/Tributação do Município de Massaranduba -SC",
+"municipio": "Massaranduba",
+"uf": "SC",
+"codigoIbge": "4210605",
+"objeto": "PRESTAÇÃO DE SERVIÇOS DE SEGURANÇA E MEDICINA DO TRABALHO (EXAMES CLINICOS, PPRA,PCMSO, LTCAT E PPP)",
+"modalidade": "Pregão - Eletrônico",
+"srp": false,
+"valorEstimado": 390344.88,
+"dataEncerramentoProposta": "2027-02-02T08:59:00",
+"dataPublicacaoPncp": "2026-12-16T11:20:02",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Psicologia / riscos psicossociais"
+],
+"cnaes": [
+"86.50-0/03"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": null,
+"processo": "172/2026"
 },
 {
 "numeroControlePNCP": "11023771000110-1-000002/2026",
@@ -52044,7 +53004,7 @@
 "codigoIbge": "2111300",
 "objeto": "Contratação de empresa especializada para o fornecimento de assinatura de licença de uso, por 12 (doze) meses, de software como serviço (SaaS) de pesquisa e comparação de preços praticados pela Administração Pública, denominado “Banco de Preços”, para subsidiar a fase de planejamento das contratações da Secretaria de Estado de Governo – SEGOV/MA, conforme condições estabelecidas no Termo de Referência.",
 "modalidade": "Inexigibilidade",
-"srp": true,
+"srp": false,
 "valorEstimado": 10278.6,
 "dataEncerramentoProposta": null,
 "dataPublicacaoPncp": "2026-12-11T11:49:50",
@@ -54283,6 +55243,846 @@
 "prioritario": true,
 "linkEdital": null,
 "processo": "049/2026"
+},
+{
+"numeroControlePNCP": "01910741000172-1-000020/2026",
+"orgao": "MUNICIPIO DE GRANJA/CAMARA MUNICIPAL",
+"cnpj": "01910741000172",
+"esfera": "Municipal",
+"poder": "Legislativo",
+"unidade": "CÂMARA MUNICIPAL DE GRANJA",
+"municipio": "Granja",
+"uf": "CE",
+"codigoIbge": "2304707",
+"objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE SOLUÇÃO DE GESTÃO E FISCALIZAÇÃO DE CONTRATOS ADMINISTRATIVOS, NO MODELO DE SOFTWARE COMO SERVIÇO (SAAS), EM NUVEM E COM ACESSO POR NAVEGADOR, INCLUÍDOS IMPLANTAÇÃO, MIGRAÇÃO DE DADOS, CAPACITAÇÃO, SUPORTE TÉCNICO E MANUTENÇÃO, PARA ATENDER ÀS NECESSIDADES DA CÂMARA MUNICIPAL DE GRANJA/CE.",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 18892.92,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T09:31:04",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://app2-compras.licitacmgranjace.com.br/pesquisa/9656",
+"processo": "20261204001"
+},
+{
+"numeroControlePNCP": "87612735000154-1-000262/2026",
+"orgao": "MUNICIPIO DE BARROS CASSAL",
+"cnpj": "87612735000154",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "PREFEITURA MUNICIPAL DE BARROS CASSAL",
+"municipio": "Barros Cassal",
+"uf": "RS",
+"codigoIbge": "4302006",
+"objeto": "Contratacao de empresa especializada na prestacao de servicos de disponibilizacao de meio eletronico de pagamento e de sistema informatizado de gestao  controle e gerenciamento do abastecimento da frota municipal  mediante cartao magnetico ou com chip  com rede de estabelecimentos credenciados.",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 100.0,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T10:06:23",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": " ",
+"processo": "210"
+},
+{
+"numeroControlePNCP": "07541279000160-1-000188/2026",
+"orgao": "MUNICIPIO DE JUCAS",
+"cnpj": "07541279000160",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "FUNDO MUNICIPAL DE SAUDE",
+"municipio": "Jucás",
+"uf": "CE",
+"codigoIbge": "2307403",
+"objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS CONTINUADOS DE TECNOLOGIA DA INFORMAÇÃO, MEDIANTE LICENCIAMENTO DE USO DE SOFTWARE ESPECIALIZADO EM GESTÃO HOSPITALAR, DESTINADO À INFORMATIZAÇÃO E AO GERENCIAMENTO DOS SERVIÇOS DE URGÊNCIA E EMERGÊNCIA DO HOSPITAL MUNICIPAL DE JUCÁS/CE, PELO PERÍODO DE 12 (DOZE) MESES, CONFORME CONDIÇÕES, ESPECIFICAÇÕES E EXIGÊNCIAS ESTABELECIDAS NO TERMO DE REFERÊNCIA, SOB RESPONSABILIDADE DA SECRETARIA MUNICIPAL DE SAÚDE.",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 65066.64,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T10:11:14",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": true,
+"linkEdital": "http://precodereferencia.m2atecnologia.com.br/c/TERl0rHPSeOphcbnZzEgHA.pHCPatwcbViw/",
+"processo": "0000420261210000124"
+},
+{
+"numeroControlePNCP": "78348059000162-1-000096/2026",
+"orgao": "CONSELHO REGIONAL DE ADMINISTRACAO DO PARANA",
+"cnpj": "78348059000162",
+"esfera": "Federal",
+"poder": "Executivo",
+"unidade": "CONSELHO REGIONAL DE ADMINISTRACAO DO PR",
+"municipio": "Curitiba",
+"uf": "PR",
+"codigoIbge": "4106902",
+"objeto": "Contratação direta de empresa especializada para fornecimento de licenças de uso de sistema em nuvem de PABX virtual em modelo SaaS, com suporte técnico constante, durante a vigência do contrato.\n",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 9540.0,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T10:12:32",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": null,
+"processo": "476920.001632/2026-04"
+},
+{
+"numeroControlePNCP": "05648696000180-1-000118/2026",
+"orgao": "MUNICIPIO DE ITAPECURU MIRIM",
+"cnpj": "05648696000180",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "Secretaria Municipal de Saúde",
+"municipio": "Itapecuru Mirim",
+"uf": "MA",
+"codigoIbge": "2105401",
+"objeto": "Contratação de pessoa jurídica especializada para a prestação de serviços de locação de solução tecnológica integrada de radiocomunicação, gestão, rastreamento e monitoramento, incluindo implantação, configuração, treinamento, manutenção e suporte técnico, para atender às necessidades da Central de Regulação de Urgência (CRU) e do Serviço de Atendimento Móvel de Urgência (SAMU 192) do Município de Itapecuru Mirim/MA.",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 65271.96,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T10:48:46",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Apoio à gestão de saúde"
+],
+"cnaes": [
+"86.60-7/00"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "",
+"processo": "2026.10.27.0064/2026"
+},
+{
+"numeroControlePNCP": "33345109000110-1-000070/2026",
+"orgao": "CONSELHO REGIONAL DOS CORRETORES DE IMOVEIS 1 REGIAO",
+"cnpj": "33345109000110",
+"esfera": "Federal",
+"poder": "Executivo",
+"unidade": "CONSELHO REGIONAL DE CORRETORES DE IMÓVEIS-RJ",
+"municipio": "Rio de Janeiro",
+"uf": "RJ",
+"codigoIbge": "3304557",
+"objeto": "Contratação de solução de software para acesso remoto, na modalidade Software as a Service (SaaS), visando atender às necessidades do setor de Tecnologia da Informação do Conselho Regional de Corretores de Imóveis – 1ª Região -RJ, conforme condições e exigências estabelecidas no Termo de Referência. ",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 3866.4,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T11:12:59",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": null,
+"processo": "1.698.587"
+},
+{
+"numeroControlePNCP": "13927758000111-1-000050/2026",
+"orgao": "FUNDO MUNICIPAL DE SAUDE",
+"cnpj": "13927758000111",
+"esfera": "Municipal",
+"poder": "Executivo",
+"unidade": "FUNDO  MUNICIPAL DE SAUDE GOVERNADOR LINDENBERG",
+"municipio": "Governador Lindenberg",
+"uf": "ES",
+"codigoIbge": "3202256",
+"objeto": "Contratação de empresa especializada na prestação de serviços continuados de acompanhamento e apoio assistencial hospitalar, por meio de cuidador, destinado ao atendimento individualizado de menor assistido pelo Município de Governador Lindenberg/ES, durante todo o período de internação em unidade hospitalar, mediante escala de trabalho que assegure cobertura ininterrupta de 24 (vinte e quatro) horas por dia, em atendimento a Secretaria Municipal de Saúde de Governador Lindenberg.",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": null,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T13:18:37",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Gestão de RH / escalas e ponto"
+],
+"cnaes": [
+"78.30-2/00"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "",
+"processo": "128709/2026"
+},
+{
+"numeroControlePNCP": "02385669000174-1-001743/2026",
+"orgao": "FIOTEC - FUNDACAO PARA O DESENVOLVIMENTO CIENTIFICO E TECNOLOGICO EM SAUDE",
+"cnpj": "02385669000174",
+"esfera": "Municipal",
+"poder": "Executivo",
+"unidade": "FIOTEC - FUNDACAO PARA O DESENVOLVIMENTO CIENTIFICO E TECNOLOGICO EM SAUDE",
+"municipio": "Rio de Janeiro",
+"uf": "RJ",
+"codigoIbge": "3304557",
+"objeto": "Serviço de instalação e configuração de solução informatizada em ambiente web e mobile, na modalidade software como serviço (saas)",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 39460.0,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T14:09:23",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://bllcompras.com/DirectBuy/DirectBuyView?param1=[gkz]gZAxfMIeC3MEGTbOwvwQRNP_vovAc2mHeXk4p6Hj2KJU66W4XUmZltOJqbODUrx1X9QQnoKgXvOLcZYNjaniEZrpDq9ZMDdyOiPoSwZCJHA=",
+"processo": "10144222-"
+},
+{
+"numeroControlePNCP": "07409010000124-1-000042/2026",
+"orgao": "CAMARA MUNICIPAL DE ANTONIO CARLOS",
+"cnpj": "07409010000124",
+"esfera": "Municipal",
+"poder": "Legislativo",
+"unidade": "CAMARA MUNICIPAL DE ANTONIO CARLOS - SC",
+"municipio": "Antônio Carlos",
+"uf": "SC",
+"codigoIbge": "4201208",
+"objeto": "Contratação de instituição especializada para a prestação de serviços continuados de tecnologia da informação e comunicação, compreendendo a continuidade da disponibilização de licença de uso institucional, hospedagem, configuração, parametrização, manutenção, atualização e suporte técnico do sistema informatizado de gestão legislativa atualmente utilizado, em plataforma web, destinado a atender às necessidades administrativas e parlamentares da Câmara Municipal de Antônio Carlos/SC, pelo período de 12 (doze) meses, sem limitação quantitativa de usuários e licenças de acesso.\nA solução deverá ser totalmente eletrônica e digital, com funcionalidades também acessíveis por dispositivos móveis, visando atender às necessidades do processo legislativo da Câmara Municipal. Deverá contemplar portal eletrônico compatível com a legislação vigente sobre acessibilidade e transparência, alimentado automaticamente com as informações pertinentes ao sistema legislativo; transmissão ao vivo das sessões plenárias em áudio e vídeo; sistema de protocolo e processo administrativo com certificação digital; sistema de votação eletrônica com possibilidade de contingência off-line; e integração com o sistema de diário oficial eletrônico utilizado pelo Município e/ou pela Câmara, quando aplicável.\nA contratação deverá contemplar todos os serviços necessários à continuidade e ao pleno funcionamento da solução, incluindo a preservação dos dados e informações institucionais existentes, configuração, parametrização, capacitação dos usuários, manutenção, atualizações e suporte técnico durante toda a vigência contratual, bem como a implantação de novas funcionalidades, quando necessária e abrangida pelo objeto contratado. Deverá assegurar a organização, a rastreabilidade, a segurança da informação e a transparência dos atos e atividades institucionais do Poder Legislativo.",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 18627.0,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T14:22:53",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "",
+"processo": "42/2026"
+},
+{
+"numeroControlePNCP": "75799577000104-1-000152/2026",
+"orgao": "MUNICIPIO DE NOVA OLIMPIA",
+"cnpj": "75799577000104",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "Unidade administrativa",
+"municipio": "Nova Olímpia",
+"uf": "PR",
+"codigoIbge": "4117206",
+"objeto": "Contratação de empresa especializada para o fornecimento de relógios de ponto eletrônicos, destinados ao registro e controle da jornada de trabalho dos servidores públicos municipais, visando atender às necessidades de todas as Secretarias da Prefeitura Municipal de Nova Olímpia – PR.",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 32572.8,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T14:40:46",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Gestão de RH / escalas e ponto"
+],
+"cnaes": [
+"78.30-2/00"
+],
+"categoria": "disputar",
+"prioritario": true,
+"linkEdital": null,
+"processo": "152/2026"
+},
+{
+"numeroControlePNCP": "03230787000176-1-000087/2026",
+"orgao": "CONSELHO REGIONAL DE PSICOLOGIA SETIMA REGIAO",
+"cnpj": "03230787000176",
+"esfera": "Federal",
+"poder": "Executivo",
+"unidade": "CONSELHO REGIONAL DE PSICOLOGIA DA 7A REGIAO",
+"municipio": "Porto Alegre",
+"uf": "RS",
+"codigoIbge": "4314902",
+"objeto": "Contratação de empresa especializada no fornecimento de solução tecnológica de e-mail marketing, na modalidade Software as a Service (SaaS), pelo período de 12 (doze) meses, com pagamento anual, nas condições estabelecidas no Termo de Referência.",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 6876.0,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T14:50:22",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": null,
+"processo": "570700246.000025/2026-71"
+},
+{
+"numeroControlePNCP": "06082303000187-1-000020/2026",
+"orgao": "INSTITUTO DE PREVIDENCIA DOS SERVIDORES PUBLICOS DO MUNICIPIO DE MIGUELOPOLIS",
+"cnpj": "06082303000187",
+"esfera": "Municipal",
+"poder": "Executivo",
+"unidade": "INST DE PREV DOS SERV PUB MUN DE MIGUELOPOLIS",
+"municipio": "Miguelópolis",
+"uf": "SP",
+"codigoIbge": "3529708",
+"objeto": "Contratação de empresa especializada na prestação de serviços de consultoria técnica para a elaboração de Avaliação Atuarial das obrigações previdenciárias dos servidores públicos de Miguelópolis/SP, em conformidade com as normas vigentes, visando atender aos requisitos legais e assegurar a sustentabilidade financeira do regime previdenciário municipal.",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 11550.0,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T14:59:35",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Auditoria / consultoria atuarial"
+],
+"cnaes": [
+"66.21-5/02"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://bllcompras.com/Process/ProcessView?param1=[gkz]eDTALcVCVhgICrIXiGO3XcMYBdlPg3zNa_63r_oTsX_woJl5E5RKyIGZHlLhvXr4AVGevUkUVlFJIIRN8mDrSku/ev4urDK2YRmUoQAmbZY=",
+"processo": "0031/2026"
+},
+{
+"numeroControlePNCP": "88771001000180-1-000397/2026",
+"orgao": "MUNICIPIO DE TRAMANDAI",
+"cnpj": "88771001000180",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "Secretaria Municipal da Fazenda",
+"municipio": "Tramandaí",
+"uf": "RS",
+"codigoIbge": "4321600",
+"objeto": "CONTRATAÃÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE 20 (VINTE) LICENÃAS INDIVIDUAIS DO PLANO CLAUDE TEAM STANDART, DA ANTHROPIC, EM AMBIENTE ORGANIZACIONAL TEAM, NA MODALIDADE SOFTWARE E A SERVIÃE (SAAS), DESTINADAS AO APOIO ÃS ATIVIDADES ADMINISTRATIVAS DA SECRETARIA MUNICIPAL DA FAZENDA DESTE MUNICÃPIO, COMPREENDENDO RECURSOS DE INTELIGÃNCIA ARTIFICIAL GENERATIVA PARA PROCESSAMENTO E ANÃLISE DE DOCUMENTOS, REDAÃÃO, REVISÃO, SÃNTESE E ESTRUTURAÃÃO DE INFORMAÃÃES.",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 39686.95,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T15:14:23",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": null,
+"processo": "62290/2026"
+},
+{
+"numeroControlePNCP": "87612537000190-1-000245/2026",
+"orgao": "MUNICIPIO DE PASSO FUNDO",
+"cnpj": "87612537000190",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "MUNICÍPIO DE PASSO FUNDO",
+"municipio": "Passo Fundo",
+"uf": "RS",
+"codigoIbge": "4314100",
+"objeto": "Contratação de empresa, para realização do diagnóstico, identificação, avaliação, classificação e elaboração do Mapeamento dos Riscos Psicossociais relacionados ao trabalho dos servidores da Prefeitura Municipal de Passo Fundo, contemplando a elaboração de Inventário de Riscos Psicossociais e Plano de Ação, em conformidade com a NR-1, Portaria MTE nº 1.419/2024 e demais normas aplicáveis.",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 10270.0,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T15:56:43",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Psicologia / riscos psicossociais"
+],
+"cnaes": [
+"86.50-0/03"
+],
+"categoria": "disputar",
+"prioritario": true,
+"linkEdital": null,
+"processo": "10071/2026"
+},
+{
+"numeroControlePNCP": "48227378000159-1-000022/2026",
+"orgao": "CONSORCIO INTERMUNICIPAL DE SAUDE DA REGIAO METROPOLITANA DE PIRACICABA  CISMETRO LIMEIRA",
+"cnpj": "48227378000159",
+"esfera": "Não informado",
+"poder": "Executivo",
+"unidade": "CONSORCIO INTERMUNICIPAL DE SAUDE DA REGIAO METROP",
+"municipio": "Limeira",
+"uf": "SP",
+"codigoIbge": "3526902",
+"objeto": "Contratação de empresa especializada para prestação de Serviços de Saúde Ocupacional e Medicina do Trabalho.",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 103440.0,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T16:39:17",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Psicologia / riscos psicossociais"
+],
+"cnaes": [
+"86.50-0/03"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "",
+"processo": "11"
+},
+{
+"numeroControlePNCP": "05240662000152-1-000001/2025",
+"orgao": "INSTITUTO DE PREVIDENCIA MUNICIPAL DE SANTA SALETE",
+"cnpj": "05240662000152",
+"esfera": "Municipal",
+"poder": "Executivo",
+"unidade": "INST. DE PREV.MUN. DE SANTA SALETE",
+"municipio": "Santa Salete",
+"uf": "SP",
+"codigoIbge": "3547650",
+"objeto": "Contratação de serviços de locação de sistema informatizado voltado ao controle interno da gestão previdenciária, assegurando o acompanhamento das contribuições e repasses ao Instituto de Previdência Municipal de Santa Salete/SP, com suporte às rotinas administrativas necessárias.",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 48725.28,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T16:46:48",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "",
+"processo": "4"
+},
+{
+"numeroControlePNCP": "21417423000181-1-000225/2026",
+"orgao": "SERVICO AUTONOMO DE AGUA E ESGOTO",
+"cnpj": "21417423000181",
+"esfera": "Municipal",
+"poder": "Executivo",
+"unidade": "SERVICO AUTONOMO DE AGUA E ESGOTO SAO LOURENCO",
+"municipio": "São Lourenço",
+"uf": "MG",
+"codigoIbge": "3163706",
+"objeto": "Contratação de empresa especializada para prestação de serviço de licenciamento de uso de solução tecnológica de inteligência de mercado e pesquisa de preços públicos, disponibilizada em ambiente de nuvem sob a modalidade software como serviço (SaaS).",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 18200.0,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T17:03:11",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": null,
+"processo": "205/2026"
+},
+{
+"numeroControlePNCP": "18163789000167-1-000036/2026",
+"orgao": "CONSORCIO DE DESENVOLVIMENTO SUSTENTAVEL DO VALE DO JIQUIRICA - CDSVJ",
+"cnpj": "18163789000167",
+"esfera": "Não informado",
+"poder": "Executivo",
+"unidade": "CDSVJ",
+"municipio": "Maracás",
+"uf": "BA",
+"codigoIbge": "2920502",
+"objeto": "1.1.\tContratação de empresa especializada para fornecimento de licenciamento de uso de software de Sistema Integrado de Gestão Pública (ERP), em ambiente virtual, contemplando os módulos de Contabilidade Pública, Planejamento Orçamentário (PPA, LDO e LOA), Transparência Pública, Controle Interno, Recursos Humanos, Folha de Pagamento, Contracheque Online, Portal do Servidor e Patrimônio, incluindo os serviços de implantação, migração de dados, parametrização, capacitação, suporte técnico, hospeda",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": 41554.56,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T18:12:35",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://bnccompras.com/Process/ProcessView?param1=[gkz]p44arb3IDgQDQv_GnU84DqGxJultu2xInxOyh5b9wHnRbOD_uEGNqkfFMUYYNYAEyzJSqdUBha9daRMnNLrKa2ejnhpgJV7gWwXddzmrY0M=",
+"processo": "049/2026"
+},
+{
+"numeroControlePNCP": "63761126000107-1-000008/2026",
+"orgao": "INSTITUTO DE PREVIDENCIA MUNICIPAL DE ESPIGAO DO OESTE - I.P.R.A.M",
+"cnpj": "63761126000107",
+"esfera": "Municipal",
+"poder": "Executivo",
+"unidade": "IPRAM - INST. DE PREV.  MUNICIPAL ESPIGÃO DO OESTE",
+"municipio": "Espigão D'Oeste",
+"uf": "RO",
+"codigoIbge": "1100098",
+"objeto": "Contratação de serviço SaaS (Software as a Service) para operacionalização da compensação financeira",
+"modalidade": "Inexigibilidade",
+"srp": false,
+"valorEstimado": 18000.0,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T09:44:41",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://transparencia.espigaodooeste.ro.gov.br/transparencia/index.php?link=aplicacoes/licitacao/detalhe_licitacao&numlic=3826&parametrotela=licitacao&anomod=2025&ug=2",
+"processo": "140"
+},
+{
+"numeroControlePNCP": "80909245000175-1-000027/2026",
+"orgao": "CAIXA DE APOSENTADORIAS E PENSOES DOS SERV. PUBL.MUN. DE CIANORTE - CAPSECI",
+"cnpj": "80909245000175",
+"esfera": "Municipal",
+"poder": "Executivo",
+"unidade": "CAPSECI",
+"municipio": "Cianorte",
+"uf": "PR",
+"codigoIbge": "4105508",
+"objeto": "Prestação de serviços pela Empresa de Tecnologia e Informações da Previdência – DATAPREV, compreendendo a disponibilização e utilização do Sistema de Compensação Previdenciária – COMPREV, na modalidade Software como Serviço (SaaS), destinado à operacionalização da compensação financeira entre o Regime Geral de Previdência Social – RGPS e os Regimes Próprios de Previdência Social – RPPS, bem como entre os próprios RPPS, nos termos da legislação aplicável.",
+"modalidade": "Inexigibilidade",
+"srp": false,
+"valorEstimado": 72000.0,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T10:04:12",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": null,
+"processo": "25"
+},
+{
+"numeroControlePNCP": "06074903000101-1-000005/2026",
+"orgao": "INSTITUTO DE PREVIDENCIA DOS SERVIDORES PUBLICOS DE INACIO MARTINS",
+"cnpj": "06074903000101",
+"esfera": "Municipal",
+"poder": "Executivo",
+"unidade": "DEPARTAMENTO DE ADMINISTRAÇÃO DO INSTITUTO DE PREVIDENCIA",
+"municipio": "Inácio Martins",
+"uf": "PR",
+"codigoIbge": "4110201",
+"objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE ASSESSORIA E CONSULTORIA TÉCNICA ATUARIAL, DESTINADO AO INSTITUTO DE PREVIDÊNCIA DOS SERVIDORES PÚBLICOS DE INÁCIO MARTINS/PR",
+"modalidade": "Inexigibilidade",
+"srp": false,
+"valorEstimado": 60000.0,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T11:03:42",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Auditoria / consultoria atuarial"
+],
+"cnaes": [
+"66.21-5/02"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": null,
+"processo": "5"
+},
+{
+"numeroControlePNCP": "83334672000160-1-000084/2026",
+"orgao": "MUNICIPIO DE ULIANOPOLIS",
+"cnpj": "83334672000160",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "PREFEITURA MUNICIPAL DE ULIANOPOLIS",
+"municipio": "Ulianópolis",
+"uf": "PA",
+"codigoIbge": "1508126",
+"objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO DE SOLUÇÃO TECNOLÓGICA, POR MEIO DE LICENÇAS NO MODELO SOFTWARE COMO SERVIÇO (SAAS), DESTINADO À GESTÃO, ACOMPANHAMENTO E FISCALIZAÇÃO DE CONTRATOS, OBRAS, SERVIÇOS DE ENGENHARIA, INCLUINDO CONTROLE DE MEDIÇÕES CRONOGRAMAS, DOCUMENTOS, RELATÓRIOS E DEMAIS INFORMAÇÕES DA EXECUÇÃO CONTRATUAL, COM DISPONIBILIZAÇÃO DE PLATAFORMA WEB, IMPLANTAÇÃO, CAPACITAÇÃO, SUPORTE TÉCNICO, MANUTENÇÃO E ATUALIZAÇÃO. \r\n",
+"modalidade": "Inexigibilidade",
+"srp": false,
+"valorEstimado": 233145.38,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T11:57:49",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://www.governotransparente.com.br/transparencia/45929488/consultarlicitacao?datainfo=MTIwMjMxMDIzMTkyNFBQUA==&clean=false",
+"processo": "020-2026-IN-PMU2026"
+},
+{
+"numeroControlePNCP": "29138344000143-1-000358/2026",
+"orgao": "MUNICIPIO DE PETROPOLIS",
+"cnpj": "29138344000143",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "SECRETARIA DE ADMINISTRACAO E DE RECURSOS HUMANOS",
+"municipio": "Petrópolis",
+"uf": "RJ",
+"codigoIbge": "3303906",
+"objeto": "PRESTAÇÃO DE SERVIÇOS DE TECNOLOGIA DA INFORMAÇÃO, CONSISTENTES EM SUPORTE TÉCNICO E MANUTENÇÃO SISTEMÁTICA (PREVENTIVA, CORRETIVA, EVOLUTIVA E ADAPTATIVA) DESTINADOS AO SISTEMA INFORMATIZADO DE GESTÃO TRIBUTÁRIA URBANNUS, MÓDULO EXECUTÁVEL DEVIDAMENTE LICENCIADO EM FAVOR DO CONTRATANTE, EM DECORRÊNCIA DE AQUISIÇÃO DE DIREITOS DE UTILIZAÇÃO LEVADA A EFEITO POR MEIO DO TERMO DE DOAÇÃO Nº 001/1996, LIVRO F-6, DE TITULARIDADE DA CONTRATADA, CONFORME O CERTIFICADO DE REGISTRO DE PROGRAMA DE COMPUTADOR PROCESSO Nº BR512021001238-0 EXPEDIDO PELO INSTITUTO NACIONAL DA PROPRIEDADE INTELECTUAL (INPI)",
+"modalidade": "Inexigibilidade",
+"srp": false,
+"valorEstimado": 1200000.0,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T13:09:28",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://imaq.diretriz.net",
+"processo": "16140"
+},
+{
+"numeroControlePNCP": "71203822000118-1-000012/2026",
+"orgao": "INSTITUTO MUNICIPAL DE SEGURIDADE SOCIAL",
+"cnpj": "71203822000118",
+"esfera": "Municipal",
+"poder": "Executivo",
+"unidade": "INSTITUTO MUNICIPAL DE SEGURIDADE SOCIAL",
+"municipio": "Passa Quatro",
+"uf": "MG",
+"codigoIbge": "3147600",
+"objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA EM CONSULTORIA ATUARIAL PARA O PLANEJAMENTO, A EXECUÇÃO E A CONSOLIDAÇÃO DO CENSO PREVIDENCIÁRIO DOS SEGURADOS E BENEFICIÁRIOS DO REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL – RPPS DO MUNICÍPIO DE PASSA QUATRO/MG, ADMINISTRADO PELO INSTITUTO MUNICIPAL DE SEGURIDADE SOCIAL – IMSS, ABRANGENDO SERVIDORES ATIVOS, APOSENTADOS, PENSIONISTAS E DEPENDENTES.",
+"modalidade": "Inexigibilidade",
+"srp": false,
+"valorEstimado": 10000.0,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T13:22:39",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Auditoria / consultoria atuarial"
+],
+"cnaes": [
+"66.21-5/02"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://imaq.diretriz.net",
+"processo": "12"
+},
+{
+"numeroControlePNCP": "01678363000143-1-000032/2026",
+"orgao": "INSTITUTO NACIONAL DE ESTUDOS E PESQUISAS EDUCACIONAIS ANISIO TEIXEIRA",
+"cnpj": "01678363000143",
+"esfera": "Federal",
+"poder": "Executivo",
+"unidade": "MEC/INEP/INST.NAC.DE EST.E PESQ.EDUCAC./DF",
+"municipio": "Brasília",
+"uf": "DF",
+"codigoIbge": "5300108",
+"objeto": "Contratação de Pacote de Serviços Pergamum, abrangendo licença de uso, hospedagem no modelo SaaS, suporte técnico mensal, bem como manutenções preventiva, corretiva, evolutiva e adaptativa",
+"modalidade": "Inexigibilidade",
+"srp": false,
+"valorEstimado": 26667.12,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T14:02:52",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": null,
+"processo": "23036.003984/2025-35"
+},
+{
+"numeroControlePNCP": "23563067000130-1-000150/2026",
+"orgao": "MUNICIPIO DE EUSEBIO",
+"cnpj": "23563067000130",
+"esfera": "Municipal",
+"poder": "Não informado",
+"unidade": "Secretaria de Desenvolvimento Social",
+"municipio": "Eusébio",
+"uf": "CE",
+"codigoIbge": "2304285",
+"objeto": "Prestação de serviços de assessoria e consultoria técnico-jurídico junto a Ouvidoria da Secretaria de Desenvolvimento Social do Município de Eusébio/CE.",
+"modalidade": "Inexigibilidade",
+"srp": false,
+"valorEstimado": 2188800.0,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T14:19:34",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Consultoria / apoio administrativo"
+],
+"cnaes": [
+"70.20-4/00 · 82.11-3/00"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://bllcompras.com/DirectBuy/DirectBuyView?param1=[gkz]JAdHcQ9aFbgWXz2_apPu0lTTEbwRSpAUmhVo_MziFZuizsPbkVDo_z5Eh2kzGkS0yEH0TVBSAR4SNGTs_YmU7w1LWB3etuHDMuEO3WpvAwg=",
+"processo": "031/2026"
+},
+{
+"numeroControlePNCP": "08109444000171-1-000171/2026",
+"orgao": "HOSPITAL OPHIR LOYOLA",
+"cnpj": "08109444000171",
+"esfera": "Estadual",
+"poder": "Executivo",
+"unidade": "Hospital Ophir Loyola",
+"municipio": "Belém",
+"uf": "PA",
+"codigoIbge": "1501402",
+"objeto": "Inscrição de 02 (dois) servidores MARIA ANGÉLICA PINHEIRO DOS SANTOS e CARLA PATRÍCIA MONTEIRO TORRES — Curso “Auditoria Governamental, Controles Interno e Externo, Compliance, Governança e Gestão de Riscos”, que acontecerá no período de 14 a 17 de abril de 2026, em João Pessoa/PB",
+"modalidade": "Inexigibilidade",
+"srp": false,
+"valorEstimado": 9580.0,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T15:00:04",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Consultoria / apoio administrativo"
+],
+"cnaes": [
+"70.20-4/00 · 82.11-3/00"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "",
+"processo": "2026/2205132"
+},
+{
+"numeroControlePNCP": "00509018000113-1-002744/2026",
+"orgao": "TRIBUNAL SUPERIOR ELEITORAL",
+"cnpj": "00509018000113",
+"esfera": "Federal",
+"poder": "Judiciário",
+"unidade": "TRIBUNAL REGIONAL ELEITORAL DA BAHIA",
+"municipio": "Salvador",
+"uf": "BA",
+"codigoIbge": "2927408",
+"objeto": "Aquisição de vaga no Curso Pré-Congresso 2- “Meio-dia com as contribuições práticas da ergonomia” e no Curso Pré-Congresso 5- “PGR”, que precedem o “23º Congresso Nacional da Associação Nacional de Medicina do Trabalho – ANAMT 2026”.",
+"modalidade": "Inexigibilidade",
+"srp": false,
+"valorEstimado": 600.0,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-16T16:27:12",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Psicologia / riscos psicossociais"
+],
+"cnaes": [
+"86.50-0/03"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": null,
+"processo": "0009206-42.2026.6.05.8000"
 }
 ]
 }
