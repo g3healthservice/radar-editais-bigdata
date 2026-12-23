@@ -1,71 +1,9 @@
 {
-"build": 1798028189,
+"build": 1798052675,
 "geradoEm": "2026-12-23",
 "modo": "incremental",
-"totalCaptado": 1997,
+"totalCaptado": 1995,
 "itens": [
-{
-"numeroControlePNCP": "27165588000190-1-000286/2026",
-"orgao": "MUNICIPIO DE CACHOEIRO DE ITAPEMIRIM",
-"cnpj": "27165588000190",
-"esfera": "Municipal",
-"poder": "Não informado",
-"unidade": "Prefeitura Municipal de Cachoeiro de Itapemirim",
-"municipio": "Cachoeiro de Itapemirim",
-"uf": "ES",
-"codigoIbge": "3201209",
-"objeto": "Contratação de empresa especializada paradisponibilização de solução tecnológica integrada de gestão e controle de frequência dos servidores públicos municipais, compreendendo a locação de equipamentos de registro eletrônico de ponto, o licenciamento de software em ambiente web e a prestação dos serviços de implantação, instalação, configuração, integração, treinamento, suporte técnico e manutenção.",
-"modalidade": "Pregão - Eletrônico",
-"srp": false,
-"valorEstimado": 2994319.67,
-"dataEncerramentoProposta": "2026-12-23T12:59:00",
-"dataPublicacaoPncp": "2026-12-08T09:22:06",
-"fonteRecurso": [
-"Não identificado no texto (conferir edital)"
-],
-"eixos": [
-"Licenciamento de software / SaaS",
-"Gestão de RH / escalas e ponto"
-],
-"cnaes": [
-"62.02/62.03/63.11",
-"78.30-2/00"
-],
-"categoria": "disputar",
-"prioritario": false,
-"linkEdital": "",
-"processo": "82535/2026"
-},
-{
-"numeroControlePNCP": "33787094000140-1-000733/2026",
-"orgao": "FUNDACAO INSTIT BRAS DE GEOGRAFIA E ESTATISTICA IBGE",
-"cnpj": "33787094000140",
-"esfera": "Federal",
-"poder": "Executivo",
-"unidade": "UNIDADE ESTADUAL DO IBGE NO RIO GRANDE DO SUL",
-"municipio": "Porto Alegre",
-"uf": "RS",
-"codigoIbge": "4314902",
-"objeto": "Contratação de serviços não continuados de administração, gerenciamento e controle do fornecimento de combustíveis, por meio de sistema informatizado e rede de postos credenciados, para abastecimento dos veículos próprios e locados utilizados nas atividades do 12º Censo Agropecuário, Florestal e Aquícola no Estado do Rio Grande do Sul.",
-"modalidade": "Pregão - Eletrônico",
-"srp": false,
-"valorEstimado": 2798072.0,
-"dataEncerramentoProposta": "2026-12-23T17:00:00",
-"dataPublicacaoPncp": "2026-12-09T04:00:05",
-"fonteRecurso": [
-"Não identificado no texto (conferir edital)"
-],
-"eixos": [
-"Licenciamento de software / SaaS"
-],
-"cnaes": [
-"62.02/62.03/63.11"
-],
-"categoria": "disputar",
-"prioritario": false,
-"linkEdital": "https://cnetmobile.estaleiro.serpro.gov.br/comprasnet-web/public/compras/acompanhamento-compra?compra=11462505000702026",
-"processo": "03643.000690/2026-77"
-},
 {
 "numeroControlePNCP": "14001532000158-1-000004/2026",
 "orgao": "MUNICIPIO DE SAO FRANCISCO DO BREJAO - FUNDO MUNICIPAL DE SAUDE",
