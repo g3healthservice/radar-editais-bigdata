@@ -1,8 +1,8 @@
 {
-"build": 1798206303,
-"geradoEm": "2026-12-25",
+"build": 1798437001,
+"geradoEm": "2026-12-28",
 "modo": "incremental",
-"totalCaptado": 2055,
+"totalCaptado": 2057,
 "itens": [
 {
 "numeroControlePNCP": "08999674000153-1-000219/2026",
@@ -4841,6 +4841,36 @@
 "prioritario": true,
 "linkEdital": "https://licitanet.com.br/sessao/211943",
 "processo": "173/2026"
+},
+{
+"numeroControlePNCP": "27277041000186-1-000004/2026",
+"orgao": "FUNDO MUNICIPAL DE EDUCACAO FME",
+"cnpj": "27277041000186",
+"esfera": "Municipal",
+"poder": "Executivo",
+"unidade": "FUNDO MUNICIPAL DE EDUCAÇÃO DE LAJEADO/TO",
+"municipio": "Lajeado",
+"uf": "TO",
+"codigoIbge": "1712009",
+"objeto": "O presente pregão tem por objeto, REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA OPERADORA DE SISTEMA DE CARTÕES PARA A PRESTAÇÃO DE SERVIÇOS DE ADMINISTRAÇÃO E GERENCIAMENTO DA AQUISIÇÃO DE COMBUSTÍVEIS (GASOLINA COMUM, ÓLEO DIESEL S10 E ÓLEO DIESEL S500), MEDIANTE SISTEMA INFORMATIZADO DE GESTÃO DE ABASTECIMENTO E REDE DE ESTABELECIMENTOS CREDENCIADOS, DESTINADOS A ATENDER ÀS DEMANDAS DO FUNDO MUNICIPAL DE EDUCAÇÃO DE LAJEADO – TO, COM FORNECIMENTO CONTÍNUO E FRACIONADO, PELO",
+"modalidade": "Pregão - Eletrônico",
+"srp": true,
+"valorEstimado": 717450.0,
+"dataEncerramentoProposta": "2027-01-13T07:30:00",
+"dataPublicacaoPncp": "2026-12-27T20:31:37",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://bnccompras.com/Process/ProcessView?param1=[gkz]J0H7SX4F12Dh1YDMbNxWOAYGcGZ6ZLc8pfaJgF72ARBeOSArYaySKz2pbTm6jX4xGdZPYSLpJONUOXRrVyg8EwmbdEetwO3YPyCIj5jI9xU=",
+"processo": "1391/2026"
 },
 {
 "numeroControlePNCP": "01612906000120-1-000121/2026",
@@ -61759,6 +61789,36 @@
 "prioritario": false,
 "linkEdital": "",
 "processo": "134/2026"
+},
+{
+"numeroControlePNCP": "46377800000127-1-005303/2026",
+"orgao": "SAO PAULO SECRETARIA DA SEGURANCA PUBLICA",
+"cnpj": "46377800000127",
+"esfera": "Estadual",
+"poder": "Executivo",
+"unidade": "ESP-COMANDO DE AVIACAO DA PM \"JOAO NEGRAO\"",
+"municipio": "São Paulo",
+"uf": "SP",
+"codigoIbge": "3550308",
+"objeto": "Contratação de serviços de licenciamento de uso, em modelo SaaS, do Sistema CAVOK (registro INPI nº BR512026006405-8), com hospedagem, suporte técnico, atualizações, manutenção corretiva e preventiva, implantação, parametrização e capacitação.",
+"modalidade": "Inexigibilidade",
+"srp": false,
+"valorEstimado": 3852500.0,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-26T16:42:31",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": null,
+"processo": "057.00570714/2026-54"
 }
 ]
 }
