@@ -1,8 +1,8 @@
 {
-"build": 1798475377,
-"geradoEm": "2026-12-28",
+"build": 1798508715,
+"geradoEm": "2026-12-29",
 "modo": "incremental",
-"totalCaptado": 2037,
+"totalCaptado": 2040,
 "itens": [
 {
 "numeroControlePNCP": "01612473000102-1-000048/2026",
@@ -7825,6 +7825,36 @@
 "prioritario": false,
 "linkEdital": "https://app2.licitardigital.com.br/pesquisa/94518",
 "processo": "001/2026"
+},
+{
+"numeroControlePNCP": "12426325000110-1-000031/2026",
+"orgao": "PMAR-FUNDO MUNICIPAL DE SAUDE",
+"cnpj": "12426325000110",
+"esfera": "Municipal",
+"poder": "Executivo",
+"unidade": "FUNDO MUNICIPAL DE SAÚDE DE AMÉLIA RODRIGUES - BA",
+"municipio": "Amélia Rodrigues",
+"uf": "BA",
+"codigoIbge": "2901106",
+"objeto": "CONTRATAÇÃO DE EMPRESA DE PESSOAS JURÍDICAS PRESTADORAS DE SERVIÇOS DE SAÚDE, INTERESSADAS EM PARTICIPAR, DE FORMA COMPLEMENTAR, DO SISTEMA ÚNICO DE SAÚDE NO MUNICÍPIO DE AMÉLIA RODRIGUES – BAHIA, NA PRESTAÇÃO DE SERVIÇOS AMBULATORIAIS ESPECIALIZADOS EM OFTALMOLOGIA, DESTINADOS AOS USUÁRIOS DO SUS DEVIDAMENTE CADASTRADOS PELA CENTRAL DE REGULAÇÃO DO MUNICÍPIO, INCLUINDO CONSULTAS, EXAMES E PROCEDIMENTOS TERAPÊUTICOS, NO ÂMBITO DA EXECUÇÃO DAS OFERTAS DE CUIDADO INTEGRAL (OCI)......",
+"modalidade": "Credenciamento",
+"srp": false,
+"valorEstimado": 1087898.16,
+"dataEncerramentoProposta": "2028-01-07T23:59:00",
+"dataPublicacaoPncp": "2026-12-28T10:01:03",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Apoio à gestão de saúde"
+],
+"cnaes": [
+"86.60-7/00"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://bllcompras.com/Process/ProcessView?param1=[gkz]xSHcbfMsqouOeoQ8VPStsLJS40P/0Ierar5bCu4C_Ll6t8MnEkRjmLMIRFz1DlNIPZ7K36a/4cVdQzhpcHJDEeDKfmt/6HkcwYIUQiI1u3M=",
+"processo": "6253/2026"
 },
 {
 "numeroControlePNCP": "35607532000176-1-000038/2026",
@@ -61219,6 +61249,66 @@
 "prioritario": false,
 "linkEdital": null,
 "processo": "057.00570714/2026-54"
+},
+{
+"numeroControlePNCP": "12477337000173-1-000015/2026",
+"orgao": "MUNICIPIO DE MISSAO VELHA - CAMARA MUNICIPAL",
+"cnpj": "12477337000173",
+"esfera": "Municipal",
+"poder": "Legislativo",
+"unidade": "Câmara Municipal de Missão Velha",
+"municipio": "Missão Velha",
+"uf": "CE",
+"codigoIbge": "2308401",
+"objeto": "Contratação de empresa especializada na prestação de serviços de consultoria técnica e a apoio administrativo para a estruturação, operacionalização e acompanhamento das rotinas da Ouvidoria da Câmara Municipal de Missão Velha/CE",
+"modalidade": "Dispensa",
+"srp": false,
+"valorEstimado": null,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-28T11:39:30",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Consultoria / apoio administrativo"
+],
+"cnaes": [
+"70.20-4/00 · 82.11-3/00"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://bllcompras.com/DirectBuy/DirectBuyView?param1=[gkz]xw7n2IPcUtxEX7lmP93Aoc3YRlPvNE9Kn5qHOFPg6gqz89rnZxI8J8xML0I7jla10n9l20rM0Lc/DntvoijQDkRoMIGcsrJ3O24xa_6KRPs=",
+"processo": "2026.12.28.1"
+},
+{
+"numeroControlePNCP": "21401757000167-1-000064/2026",
+"orgao": "CAMARA MUNICIPAL DE POCOS DE CALDAS",
+"cnpj": "21401757000167",
+"esfera": "Municipal",
+"poder": "Legislativo",
+"unidade": "Câmara Municipal de Poços de Caldas",
+"municipio": "Poços de Caldas",
+"uf": "MG",
+"codigoIbge": "3151800",
+"objeto": "[Portal de Compras Públicas] - Disponibilização temporária do sistema informatizado de gestão pública utilizado pela Câmara Municipal de Poços de Caldas durante o exercício de 2026, incluindo o acesso às respectivas bases de dados e funcionalidades necessárias ao encerramento contábil do exercício, à geração dos demonstrativos e arquivos pertinentes às obrigações de prestação de contas e à prestação de suporte técnico, inclusive para eventuais ajustes e reprocessamentos abrangidos pelo objeto, conforme condições e especificações estabelecidas no Termo de Referência.",
+"modalidade": "Inexigibilidade",
+"srp": false,
+"valorEstimado": 15000.0,
+"dataEncerramentoProposta": null,
+"dataPublicacaoPncp": "2026-12-28T10:18:35",
+"fonteRecurso": [
+"Não identificado no texto (conferir edital)"
+],
+"eixos": [
+"Licenciamento de software / SaaS"
+],
+"cnaes": [
+"62.02/62.03/63.11"
+],
+"categoria": "disputar",
+"prioritario": false,
+"linkEdital": "https://www.portaldecompraspublicas.com.br/processos/MG/Camara-Municipal-de-Pocos-de-Caldas-4150/INEX-15-2026-2026-533893",
+"processo": "67-2026"
 }
 ]
 }
